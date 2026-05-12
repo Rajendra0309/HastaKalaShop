@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HastaKala Shop</string>
+    <string name="app_name_header">HastaKala Shop</string>
+    <string name="label_login">Login</string>
+    <string name="label_signup">Sign Up</string>
+    <string name="label_artisan_login">Artisan Login</string>
+    <string name="label_artisan_journey">Start your digital artisan journey</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_password">Password</string>
+    <string name="label_full_name">Full Name</string>
+    <string name="label_new_artisan">New Artisan? Create an account</string>
+    <string name="label_already_artisan">Already an artisan? Login</string>
+    <string name="label_create_account">Create Account</string>
+    <string name="label_join_hastakala">Join HastaKala</string>
+    <string name="greet_morning">Good Morning</string>
+    <string name="greet_afternoon">Good Afternoon</string>
+    <string name="greet_evening">Good Evening</string>
+    <string name="greet_night">Good Night</string>
+
+    <!-- Home Dashboard -->
+    <string name="label_today_income">Today\'s Income</string>
+    <string name="label_weekly_income">This Week</string>
+    <string name="label_top_sellers">Your Best Products This Week</string>
+    <string name="label_sales_breakdown">Sales Breakdown</string>
+    <string name="label_ai_insight">Smart Tip</string>
+    <string name="label_transactions">Sales Today</string>
+    <string name="label_no_sales">No sales yet recorded.\nTap below to log your first sale.</string>
+    <string name="label_no_sales_yet">No sales yet recorded</string>
+    <string name="label_ai_insight_placeholder">Log your first sale to get a smart tip</string>
+    <string name="units_sold_count">sales</string>
+
+    <!-- Log Sale -->
+    <string name="label_log_sale">Log a Sale</string>
+    <string name="label_select_product">What did you sell?</string>
+    <string name="label_select_color">Which color?</string>
+    <string name="label_quantity">How many?</string>
+    <string name="label_total">Total</string>
+    <string name="btn_save_sale">SAVE SALE</string>
+    <string name="hint_quantity">Qty</string>
+
+    <!-- Best Seller -->
+    <string name="label_best_seller">Best Sellers</string>
+    <string name="label_this_week">This Week</string>
+    <string name="label_this_month">This Month</string>
+    <string name="label_all_time">All Time</string>
+    <string name="label_units_sold">sold</string>
+    <string name="label_no_data">Sell something to see your best sellers!\nEvery sale counts.</string>
+
+    <!-- Income Log -->
+    <string name="label_income_log">My Earnings</string>
+    <string name="label_total_income">Total Income</string>
+    <string name="label_total_sales">Total Sales</string>
+    <string name="label_rupees_symbol">₹</string>
+
+    <!-- Stock Alert -->
+    <string name="label_stock_alert">My Stock</string>
+    <string name="label_all_stock">All Stock</string>
+    <string name="label_low_stock">Low Stock</string>
+    <string name="label_low_stock_filter">Low Stock</string>
+    <string name="label_in_stock">In Stock</string>
+    <string name="label_set_threshold">Set Alert</string>
+    <string name="label_set_alert">Set Alert</string>
+    <string name="label_set_alert_title">Set Low Stock Alert</string>
+    <string name="label_set_alert_instructions">Choose a minimum quantity. We will notify you when stock falls below this level.</string>
+    <string name="label_current_stock">Current Stock</string>
+    <string name="label_minimum_threshold">Minimum Threshold</string>
+    <string name="btn_update">Update</string>
+    <string name="label_all_stock_ok">All stock levels are good!</string>
+
+    <!-- Add Product -->
+    <string name="label_add_product">Add New Item</string>
+    <string name="hint_product_name">e.g. Banana Fiber Bag</string>
+    <string name="hint_category">Type of item</string>
+    <string name="hint_price">Selling price (₹)</string>
+    <string name="btn_save_product">ADD THIS ITEM</string>
+    <string name="label_select_icon">Choose an Emoji</string>
+
+    <!-- Sale Detail -->
+    <string name="label_sale_detail">Sale Record</string>
+    <string name="label_product">Product</string>
+    <string name="label_color">Color</string>
+    <string name="label_date">Date &amp; Time</string>
+    <string name="label_price_per_item">Selling price (₹)</string>
+    <string name="btn_edit">Edit This Sale</string>
+    <string name="btn_delete">Remove This Sale</string>
+    <string name="btn_save">Save</string>
+    <string name="label_cancel">Cancel</string>
+    <string name="label_save">Save</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_log_sale">Log Sale</string>
+    <string name="nav_best_seller">Best Seller</string>
+    <string name="nav_income">Income</string>
+    <string name="nav_stock">Stock</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Profile & Settings -->
+    <string name="label_artisan_profile">Artisan Profile</string>
+    <string name="label_app_theme">App Theme</string>
+    <string name="label_secure_lock">Secure App Lock</string>
+    <string name="label_secure_lock_desc">Requires PIN or fingerprint to open app</string>
+    <string name="label_personal_info">Personal Information</string>
+    <string name="label_app_settings">App Settings</string>
+    <string name="label_save_profile">Save Profile Changes</string>
+    <string name="label_verified_artisan">Verified Artisan</string>
+    <string name="label_logout">Logout</string>
+    <string name="label_preferred_language">Preferred Language</string>
+    <string name="label_date_of_birth">Date of Birth</string>
+    <string name="label_select_date">Select Date</string>
+    <string name="label_phone_number">Phone Number</string>
+    <string name="label_address">Address</string>
+
+    <!-- Delete Account -->
+    <string name="label_delete_account">Delete My Account</string>
+    <string name="label_delete_warning">Warning: This action is permanent and cannot be undone. All your sales records and profile data will be lost forever.</string>
+    <string name="label_delete_confirm_title">Confirm Deletion</string>
+    <string name="label_delete_instructions">To delete, please verify your identity by entering your Date of Birth and Account Password correctly.</string>
+    <string name="btn_delete_permanently">DELETE ACCOUNT PERMANENTLY</string>
+    <string name="msg_delete_success">Account deleted successfully.</string>
+    <string name="msg_delete_error">Incorrect details or error deleting account.</string>
+</resources>

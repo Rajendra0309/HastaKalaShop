@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಹಸ್ತಕಲಾ ಶಾಪ್</string>
+    <string name="app_name_header">ಹಸ್ತಕಲಾ ಶಾಪ್</string>
+    <string name="label_login">ಲಾಗಿನ್</string>
+    <string name="label_signup">ಸೈನ್ ಅಪ್</string>
+    <string name="label_artisan_login">ಕುಶಲಕರ್ಮಿ ಲಾಗಿನ್</string>
+    <string name="label_artisan_journey">ನಿಮ್ಮ ಡಿಜಿಟಲ್ ಕುಶಲಕರ್ಮಿ ಪ್ರಯಾಣವನ್ನು ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="label_email">ಇಮೇಲ್ ವಿಳಾಸ</string>
+    <string name="label_password">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="label_full_name">ಪೂರ್ಣ ಹೆಸರು</string>
+    <string name="label_new_artisan">ಹೊಸ ಕುಶಲಕರ್ಮಿ? ಖಾತೆಯನ್ನು ರಚಿಸಿ</string>
+    <string name="label_already_artisan">ಈಗಾಗಲೇ ಕುಶಲಕರ್ಮಿಯೇ? ಲಾಗಿನ್ ಮಾಡಿ</string>
+    <string name="label_create_account">ಖಾತೆಯನ್ನು ರಚಿಸಿ</string>
+    <string name="label_join_hastakala">ಹಸ್ತಕಲಾ ಸೇರಿ</string>
+    <string name="greet_morning">ಶುಭೋದಯ</string>
+    <string name="greet_afternoon">ಶುಭ ಮಧ್ಯಾಹ್ನ</string>
+    <string name="greet_evening">ಶುಭ ಸಂಜೆ</string>
+    <string name="greet_night">ಶುಭ ರಾತ್ರಿ</string>
+
+    <!-- Home Dashboard -->
+    <string name="label_today_income">ಇಂದಿನ ಆದಾಯ</string>
+    <string name="label_weekly_income">ಈ ವಾರ</string>
+    <string name="label_top_sellers">ಈ ವಾರದ ಅತ್ಯುತ್ತಮ ಉತ್ಪನ್ನಗಳು</string>
+    <string name="label_sales_breakdown">ಮಾರಾಟದ ವಿವರ</string>
+    <string name="label_ai_insight">ಸ್ಮಾರ್ಟ್ ಮಾಹಿತಿ</string>
+    <string name="label_transactions">ಇಂದಿನ ಮಾರಾಟಗಳು</string>
+    <string name="label_no_sales">ಇನ್ನೂ ಯಾವುದೇ ಮಾರಾಟವಿಲ್ಲ!\nಮೊದಲ ಮಾರಾಟವನ್ನು ದಾಖಲಿಸಲು ಕೆಳಗೆ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="label_ai_insight_placeholder">ಸ್ಮಾರ್ಟ್ ಮಾಹಿತಿ ಪಡೆಯಲು ನಿಮ್ಮ ಮೊದಲ ಮಾರಾಟವನ್ನು ದಾಖಲಿಸಿ</string>
+    <string name="units_sold_count">ಮಾರಾಟಗಳು</string>
+
+    <!-- Log Sale -->
+    <string name="label_log_sale">ಮಾರಾಟ ದಾಖಲಿಸಿ</string>
+    <string name="label_select_product">ನೀವು ಏನು ಮಾರಾಟ ಮಾಡಿದ್ದೀರಿ?</string>
+    <string name="label_select_color">ಯಾವ ಬಣ್ಣ?</string>
+    <string name="label_quantity">ಎಷ್ಟು ಪ್ರಮಾಣ?</string>
+    <string name="label_total">ಒಟ್ಟು ಮೊತ್ತ</string>
+    <string name="btn_save_sale">ಮಾರಾಟ ಉಳಿಸಿ</string>
+    <string name="hint_quantity">ಪ್ರಮಾಣ</string>
+
+    <!-- Best Seller -->
+    <string name="label_best_seller">ಅತ್ಯುತ್ತಮ ಮಾರಾಟ</string>
+    <string name="label_this_week">ಈ ವಾರ</string>
+    <string name="label_this_month">ಈ ತಿಂಗಳು</string>
+    <string name="label_all_time">ಎಲ್ಲಾ ಸಮಯ</string>
+    <string name="label_units_sold">ಮಾರಾಟವಾಗಿದೆ</string>
+    <string name="label_no_data">ಅತ್ಯುತ್ತಮ ಮಾರಾಟಗಾರರನ್ನು ನೋಡಲು ಏನನ್ನಾದರೂ ಮಾರಿ!\nಪ್ರತಿ ಮಾರಾಟವೂ ಮುಖ್ಯ.</string>
+
+    <!-- Income Log -->
+    <string name="label_income_log">ನನ್ನ ಗಳಿಕೆ</string>
+    <string name="label_total_income">ಒಟ್ಟು ಆದಾಯ</string>
+    <string name="label_total_sales">ಒಟ್ಟು ಮಾರಾಟ</string>
+    <string name="label_rupees_symbol">₹</string>
+
+    <!-- Stock Alert -->
+    <string name="label_stock_alert">ನನ್ನ ದಾಸ್ತಾನು</string>
+    <string name="label_low_stock">ಕಡಿಮೆ ದಾಸ್ತಾನು</string>
+    <string name="label_in_stock">ದಾಸ್ತಾನಿನಲ್ಲಿದೆ</string>
+    <string name="label_set_threshold">ಎಚ್ಚರಿಕೆ ಹೊಂದಿಸಿ</string>
+    <string name="label_current_stock">ಪ್ರಸ್ತುತ ದಾಸ್ತಾನು</string>
+    <string name="label_minimum_threshold">ಕನಿಷ್ಠ ಮಿತಿ</string>
+    <string name="btn_update">ಅಪ್‌ಡೇಟ್</string>
+    <string name="label_all_stock_ok">ಎಲ್ಲಾ ದಾಸ್ತಾನು ಮಟ್ಟಗಳು ಚೆನ್ನಾಗಿವೆ!</string>
+
+    <!-- Add Product -->
+    <string name="label_add_product">ಹೊಸ ಐಟಂ ಸೇರಿಸಿ</string>
+    <string name="hint_product_name">ಉದಾ: ಬನಾನ ಫೈಬರ್ ಬ್ಯಾಗ್</string>
+    <string name="hint_category">ಐಟಂ ಪ್ರಕಾರ</string>
+    <string name="hint_price">ಮಾರಾಟ ಬೆಲೆ (₹)</string>
+    <string name="btn_save_product">ಐಟಂ ಸೇರಿಸಿ</string>
+    <string name="label_select_icon">ಎಮೋಜಿ ಆಯ್ಕೆಮಾಡಿ</string>
+
+    <!-- Sale Detail -->
+    <string name="label_sale_detail">ಮಾರಾಟ ದಾಖಲೆ</string>
+    <string name="label_product">ಉತ್ಪನ್ನ</string>
+    <string name="label_color">ಬಣ್ಣ</string>
+    <string name="label_date">ದಿನಾಂಕ ಮತ್ತು ಸಮಯ</string>
+    <string name="label_price_per_item">ಮಾರಾಟ ಬೆಲೆ (₹)</string>
+    <string name="btn_edit">ಈ ಮಾರಾಟವನ್ನು ಎಡಿಟ್ ಮಾಡಿ</string>
+    <string name="btn_delete">ಈ ಮಾರಾಟವನ್ನು ಅಳಿಸಿ</string>
+    <string name="btn_save">ಉಳಿಸಿ</string>
+    <string name="label_cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="label_save">ಉಳಿಸಿ</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">ಮುಖಪುಟ</string>
+    <string name="nav_log_sale">ಮಾರಾಟ ದಾಖಲೆ</string>
+    <string name="nav_best_seller">ಅತ್ಯುತ್ತಮ ಮಾರಾಟ</string>
+    <string name="nav_income">ಆದಾಯ</string>
+    <string name="nav_stock">ದಾಸ್ತಾನು</string>
+    <string name="nav_profile">ಪ್ರೊಫೈಲ್</string>
+
+    <!-- Profile & Settings -->
+    <string name="label_artisan_profile">ಕುಶಲಕರ್ಮಿ ಪ್ರೊಫೈಲ್</string>
+    <string name="label_app_theme">ಆಪ್ ಥೀಮ್</string>
+    <string name="label_secure_lock">ಸುರಕ್ಷಿತ ಆಪ್ ಲಾಕ್</string>
+    <string name="label_secure_lock_desc">ಆಪ್ ತೆರೆಯಲು ಪಿನ್ ಅಥವಾ ಫಿಂಗರ್ ಪ್ರಿಂಟ್ ಅಗತ್ಯವಿದೆ</string>
+    <string name="label_personal_info">ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ</string>
+    <string name="label_app_settings">ಆಪ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="label_save_profile">ಪ್ರೊಫೈಲ್ ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ</string>
+    <string name="label_verified_artisan">ಪರಿಶೀಲಿಸಿದ ಕುಶಲಕರ್ಮಿ</string>
+    <string name="label_logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="label_preferred_language">ಆದ್ಯತೆಯ ಭಾಷೆ</string>
+    <string name="label_date_of_birth">ಜನ್ಮ ದಿನಾಂಕ</string>
+    <string name="label_select_date">ದಿನಾಂಕ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="label_phone_number">ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="label_address">ವಿಳಾಸ</string>
+    <string name="label_no_sales_yet">ಇನ್ನೂ ಯಾವುದೇ ಮಾರಾಟ ದಾಖಲಾಗಿಲ್ಲ</string>
+
+    <!-- Delete Account -->
+    <string name="label_delete_account">ನನ್ನ ಖಾತೆಯನ್ನು ಅಳಿಸಿ</string>
+    <string name="label_delete_warning">ಎಚ್ಚರಿಕೆ: ಈ ಕ್ರಮವು ಶಾಶ್ವತವಾಗಿದೆ ಮತ್ತು ಹಿಂತಿರುಗಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ನಿಮ್ಮ ಎಲ್ಲಾ ಮಾರಾಟ ದಾಖಲೆಗಳು ಮತ್ತು ಪ್ರೊಫೈಲ್ ಡೇಟಾ ಶಾಶ್ವತವಾಗಿ ಕಳೆದುಹೋಗುತ್ತದೆ.</string>
+    <string name="label_delete_confirm_title">ಅಳಿಸುವಿಕೆಯನ್ನು ದೃಢೀಕರಿಸಿ</string>
+    <string name="label_delete_instructions">ಅಳಿಸಲು, ದಯವಿಟ್ಟು ನಿಮ್ಮ ಜನ್ಮ ದಿನಾಂಕ ಮತ್ತು ಖಾತೆಯ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಸರಿಯಾಗಿ ನಮೂದಿಸುವ ಮೂಲಕ ನಿಮ್ಮ ಗುರುತನ್ನು ದೃಢೀಕರಿಸಿ.</string>
+    <string name="btn_delete_permanently">ಖಾತೆಯನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಿ</string>
+    <string name="msg_delete_success">ಖಾತೆಯನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಅಳಿಸಲಾಗಿದೆ.</string>
+    <string name="msg_delete_error">ತಪ್ಪು ವಿವರಗಳು ಅಥವಾ ಖಾತೆಯನ್ನು ಅಳಿಸುವಲ್ಲಿ ದೋಷ.</string>
+</resources>
